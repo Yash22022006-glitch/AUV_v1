@@ -76,6 +76,3 @@
 2. Fine-tune from `runs/detect/sauvc_runs/sauvc_yolo11n_10cls_960/weights/best.pt` for 50 epochs (`imgsz=960`, `batch=4`, `lr0=0.001`).
 3. Adjust `HSV_CONFIG` in `perception_api.py` using real `drum_color_scores` and gate strip HSV readings, then swap `BEST_PT` to the fine-tuned weights.
 
----
-
-*Note: `[github.com/Yash22022006-glitch/AUV_v1](https://github.com/Yash22022006-glitch/AUV_v1)` could not be accessed directly during report generation (likely private or restricted). Make the repo public or paste its file tree/README if you want this document cross-checked against the exact repository contents.*
